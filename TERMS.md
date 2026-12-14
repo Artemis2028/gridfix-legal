@@ -1,3 +1,95 @@
+# GridFix terms of use for iPhone, iPad and Apple Watch
+
+**Using MGRS GPS for Android?** [Jump to the existing Android version](#android). The Apple section applies only to GridFix on iPhone, iPad and Apple Watch.
+
+Effective for iOS on December 13, 2026. These terms cover GridFix and GridFix hosting provided by Apollo Developments LLC. Contact [support@apollodevstudio.com](mailto:support@apollodevstudio.com) for help.
+
+## Navigation and safety
+
+GridFix helps with planning, training and recreation. GPS readings, maps, elevations, routes and turn instructions may be incomplete, outdated or wrong. Keep an independent means of navigation available. Team messages and location updates can arrive late or fail. Do not rely on GridFix for emergency communication or rescue.
+
+## Driving and route guidance
+
+**Before you drive**, review the entire route and set up guidance while safely parked. A suggested road may be private, closed, impassable or unsuitable for your vehicle. A line drawn by hand or snapped to a road does not establish a right of access. Check restrictions and conditions even if you have used the route before.
+
+**While driving**, keep your attention on the road. Obey traffic laws, signs, signals, closures and directions from traffic officials. Use your judgment and follow actual road conditions. Ignore any instruction that would be unsafe or illegal. Do not interact with GridFix while driving. Pull over and park safely before changing a route, reading a message or adjusting settings.
+
+You are responsible for operating your vehicle safely. A route review or a navigation check cannot establish that a road is safe. You assume the ordinary risks of relying on location data and route guidance to the extent permitted by applicable law.
+
+**YOUR USE OF THIS REAL TIME ROUTE GUIDANCE APPLICATION IS AT YOUR SOLE RISK. LOCATION DATA MAY NOT BE ACCURATE.**
+
+## License and personal data
+
+Your use of the app is subject to the license supplied through the App Store. These terms also govern the GridFix services provided by Apollo Developments LLC. Do not resell or redistribute the app or circumvent its access controls. Third-party and open-source components retain their own licenses. GridFix has no government or military affiliation.
+
+You retain your rights to personal waypoints, routes, tracks, drawings and other material you create. Keep backups of important information. When you send material to others, you authorize delivery and storage for that purpose. Only share material you have the right to share. See our [privacy policy](PRIVACY.md) for details.
+
+## Free access and GridFix Pro
+
+You can read your grid, use the compass, view the map and browse saved items for free. GridFix Pro adds editing, route planning and other features shown in the app. The paired Apple Watch app requires Pro.
+
+Apple displays your plan, billing interval, price and any introductory offer before you subscribe. Pro renews automatically unless canceled. Manage the subscription through the store account used to subscribe. Uninstalling GridFix or deleting a server does not cancel Pro. When access ends, you can still view your saved items. Reconnect to the store if GridFix needs to verify your subscription.
+
+## Team access
+
+You choose which TAK server to connect to. Third-party operators set their own terms for access, retention and support. Confirm you trust the operator before sharing material. A GridFix team seat lets you connect to that team, chat, share your location and see shared items without a personal subscription. Editing and sending map items require Pro. The owner can invite members and manage the hosted server without Pro.
+
+## Fixed-term server hosting
+
+Hosting is a separate one-time purchase through Apple. Choose an available location, a team size and a term of 1, 3, 7, 14 or 30 days. Squad has 10 seats and Platoon has 25. Hosting does not renew automatically or include a personal Pro subscription. Your region determines where the team server runs. We process orders and store team backups in Virginia, United States, including for servers in Sydney.
+
+Paid time starts when we accept the order and begin setup. Check the expiry time in the app. An extension adds days to the current expiry. During the three-day grace period after expiry, an extension starts from the time you extend. A Squad owner can upgrade to Platoon for the remaining term. The upgrade price depends on the remaining time. An upgrade adds seats without extending the term. An upgrade or recovery can interrupt access.
+
+After the grace period, the running server is retired. If a final backup succeeds, the owner can buy time to restore it before the deadline shown in the app. The ordinary deadline is 30 days from paid expiry, including the grace period. Backups can be incomplete or unavailable. Store your own copy of anything you need.
+
+Protect the recovery code and keep it separate from your device. Anyone with the code and server details may be able to manage or delete your server. Never send the code to support. Confirmed owner deletion is permanent. Copies already delivered to other devices can remain. See [support](SUPPORT.md) for deletion and recovery.
+
+For missing purchases, keep your order number and contact support before buying again. Refund requests are handled through the marketplace that processed payment, subject to applicable consumer rights. If a store refunds a hosting purchase before setup finishes, the order may be canceled before you receive the server. After delivery, a refund removes unused time from the refunded purchase. Time from a separate paid extension stays on the server. If no paid time remains, check the server card for its status and deadlines.
+
+A refunded seat upgrade can reduce your team’s limit from 25 seats to 10. A separate paid Platoon extension keeps the 25-seat limit while it covers the team. Check your server card before ordering another upgrade.
+
+## Responsible use
+
+Follow applicable law and respect the rights of others. Do not harass anyone, share unlawful content, interfere with other teams, bypass seat limits or payment checks, or resell hosting without permission. Do not upload classified information or information that requires an accredited system. Standard hosting allows server operators to access team content.
+
+These rules apply to team chats, profiles, invitations, shared map items, folders and attachments. Do not post threats, harassment, hateful attacks, sexually explicit material, spam or content that exploits children. Do not impersonate others or share someone’s private information, location or images without permission.
+
+To report a message, open its message options in GridFix. You can block the sender on this device and review an email draft. To report other team content or question an access restriction, email support@apollodevstudio.com. Describe what happened, when and whether GridFix hosts the server. Include the message ID if available. Leave out private files and locations. You can contact Apollo directly about a team administrator without contacting that person first. If an independent operator runs your server, you can also report the issue to that operator when appropriate.
+
+Blocking a sender leaves Pro and paid hosting unchanged. If a restriction affects paid hosting, contact support about the order before buying again. Use the original marketplace to request a refund. Your rights under applicable consumer law still apply.
+
+Online maps, roads and elevation depend on their providers. Follow their licenses and attribution requirements. Do not scrape or redistribute tiles outside the rights granted by the provider. Keep the provider credits visible when sharing a map. See the in-app notices for map and open-source credits.
+
+When you use Esri basemaps in GridFix, follow the terms for application users in the [ArcGIS Location Platform Agreement](https://www.esri.com/content/dam/esrisites/en-us/media/legal/platform/platform-legal.pdf). View these maps in GridFix and keep Esri and contributor credits visible. Do not extract or redistribute tiles. GridFix’s offline basemap downloads use USGS maps.
+
+Road data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright). GridFix uses road data from Geofabrik extracts. Apollo prepares and serves smaller regional files for the Gulf region and Iraq. The road databases are available under the [Open Database License 1.0](https://opendatacommons.org/licenses/odbl/1-0/).
+
+## Service changes and termination
+
+Maps, connectivity and hosted services may be interrupted. We cannot guarantee uninterrupted operation, accurate routes or recovery of every item. You can stop using the app at any time.
+
+Apollo may restrict access to team services for material violations of these terms. If waiting could put someone at risk, we may act before giving notice. When we can reach you, we’ll explain what changed, why and how to appeal. We limit the identifying details we share about anyone who reports a problem.
+
+You can appeal an Apollo restriction by emailing support@apollodevstudio.com even if you received no notice. A block on one device, a pause while you review the team rules or a decision by a team administrator or independent operator is separate from an Apollo restriction.
+
+A team restriction does not cancel GridFix Pro. Hosting time, grace periods and backup deadlines keep running during a restriction or appeal. An appeal does not automatically give you a credit or refund.
+
+## Warranties, liability and your rights
+
+GridFix cannot guarantee that a route is safe, lawful, passable or suitable for your vehicle. Where the law allows, Apollo Developments LLC provides the app and guidance as available, without additional implied warranties of accuracy, fitness for a particular purpose or uninterrupted availability.
+
+To the extent permitted by law, Apollo Developments LLC limits its liability for indirect or consequential losses arising from use of the app, including reliance on a suggested route or missed turn. This limitation does not apply to fraud, gross negligence or intentional misconduct. Nothing in these terms takes away mandatory consumer rights or limits liability for injury, death, property damage or other loss where the law prohibits such a limitation.
+
+For customers in Australia, nothing in these terms excludes or limits rights or remedies that cannot be excluded under the Australian Consumer Law.
+
+We will post revised terms here with an updated effective date.
+
+---
+
+## Android
+
+The following document applies only to the existing MGRS GPS app on Google Play. Its statements about accounts, servers and billing apply to that Android version alone.
+
 # MGRS GPS Terms of Use
 
 **Effective date:** September 4, 2026
