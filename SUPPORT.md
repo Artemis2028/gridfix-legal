@@ -6,9 +6,15 @@ For help from Apollo Developments LLC, email [support@apollodevstudio.com](mailt
 
 ## Which server type can I buy?
 
-At launch, GridFix offers **Standard** hosting only. When you set up a new server, **Secure** may appear selected. Authorized GridFix operators can read messages and see shared positions on a Standard team. You can’t change the server type later, even when you extend.
+GridFix offers **Standard** hosting. Authorized GridFix operators can read team messages and see shared positions.
 
-If that works for your team, select **Standard**. Check the seats, days and region. Make sure the button says **Buy Standard** and shows the price you expect before you continue.
+Check the team size, number of days and region. Read the notice and tap **I understand and choose Standard** if you agree. Check the price beside **Buy Standard** before you continue. Hosting is a separate one-time purchase. It does not renew automatically.
+
+## Apple asks if I want to buy again
+
+If you’re looking for a team you already paid for, don’t buy again. On the device you used to buy it, open **TAK**. If Chat is showing, tap **Server** or the gear icon. Open **Team server** and look for a pending order or an existing team. To regain access to one running team, use **Restore** with its recovery code. A new purchase can start another team.
+
+If you meant to start a second team, check the region, seats, duration and price in GridFix before confirming. If you’re unsure whether the first order went through, check your [Apple purchase history](https://support.apple.com/en-us/118212) and contact support before paying again.
 
 ## I paid but my server is missing
 
@@ -22,7 +28,9 @@ If a failed order shows **Request refund**, tap it to open Apple’s refund shee
 
 To restore one active team, open **TAK → Team server → Restore**. Enter that team’s recovery code and tap **Restore**. Never send the code to support.
 
-On iOS 18 or iPadOS 18 or later, you can also try **Restore purchases** with the Apple Account used to buy hosting. This can restore several teams at once. Restoring access to a Standard team can replace its previous owner sign-in. Allow a few minutes, then check your server cards. Keep your recovery code in case a purchase is missing.
+On iOS 18 or iPadOS 18 or later, you can also try **Restore purchases** with the Apple Account used to buy hosting. Check the warning before tapping **Restore all teams**. This can replace owner sign-ins for several teams and interrupt current connections. For one team, use its recovery code instead. Allow a few minutes, then check your server cards. Keep your recovery code in case a purchase is missing.
+
+If GridFix says your purchase history is too large, use **Restore** with one recovery code at a time. Reopen **Restore** for each additional team. If you lost a code, contact support. Keep your other codes private.
 
 If a paid server has shut down, look for **Bring it back** on its card. Restoring an available backup requires a new hosting purchase.
 
@@ -78,9 +86,9 @@ If you own a test server, choose **End test server** on its card and confirm. En
 
 If you own a paid server, open **TAK**. From Chat, tap **Server** or the gear icon. Open **Team server** and choose **Delete server** on the correct team’s card. This ends access for everyone on the team. It does not cancel your personal Pro subscription or automatically refund unused time.
 
-Enter your recovery code only in GridFix, confirm the request and wait for the result. If a change is still in progress, retry when it finishes. Contact support if cleanup stays pending.
+In the app, enter your recovery code, confirm the request and wait for the result. You don’t need the server ID to delete from the team’s card. If a change is still in progress, retry when it finishes. Contact support if cleanup stays pending.
 
-If you lost your recovery code or cannot access the app, email [support@apollodevstudio.com](mailto:support@apollodevstudio.com) with the subject **GridFix hosted server deletion request**. Put your Apple Order ID in the message body. Never email your recovery code or password. We need to confirm ownership before deleting a server. Sending a request does not delete the server. Wait for confirmation that deletion is complete.
+If you lost your recovery code, can’t find the team card or no longer have the app, you can request deletion without restoring or buying again. Email [support@apollodevstudio.com](mailto:support@apollodevstudio.com?subject=GridFix%20hosted%20server%20deletion%20request) with the subject **GridFix hosted server deletion request**. Put your Apple Order ID in the message body. Never email your recovery code or password. We need to confirm ownership before deleting a server. Sending a request does not delete the server. Wait for confirmation that deletion is complete.
 
 Once deletion finishes, the hosted server, uploads and recovery backups cannot be restored. Teammates can retain delivered copies. The [privacy policy](PRIVACY.md) explains what records remain.
 
@@ -102,7 +110,7 @@ Chat cleanup normally runs nightly for messages older than 30 days. Backups and 
 
 Older shared items and their change history may still show your sign-in name or callsign. To rejoin a Standard team, ask the owner or an admin for a new login.
 
-To ask for removal after leaving, email [support@apollodevstudio.com](mailto:support@apollodevstudio.com) with the subject **GridFix content removal**. Describe the type of item and its approximate date. You can ask without rejoining. Do not send private team messages, files, passwords or recovery codes.
+To ask for removal after leaving, email [support@apollodevstudio.com](mailto:support@apollodevstudio.com?subject=GridFix%20content%20removal) with the subject **GridFix content removal**. Describe the type of item and its approximate date. You can ask without rejoining. Do not send private team messages, files, passwords or recovery codes.
 
 **Forget server** and **Erase TAK data on this device** only clear local data. If you cannot leave in the app, ask the owner or an admin to remove your access. Contact [support@apollodevstudio.com](mailto:support@apollodevstudio.com) about data that remains on a GridFix server. For a server hosted by another provider, contact that operator.
 
@@ -117,6 +125,8 @@ If GridFix flags a racial slur in a new message or caption, edit the text and tr
 Tap the three dots beside a received message. On iPhone or iPad, choose **Review in Mail** if available. In night mode, choose **Open Mail** to continue or **Stay in night mode** to go back.
 
 If the email option is missing or you prefer another email app, tap **Copy address** and paste it into the To field of a new email. Return to GridFix, tap **Copy report** and paste it into the message. Describe the issue and review the details before sending. You can also email [support@apollodevstudio.com](mailto:support@apollodevstudio.com) directly. Include the message time and ID if available. Leave out private team details. You can contact Apollo directly about a team administrator without contacting that person first. If an independent operator runs your server, you can also report the issue to that operator when appropriate.
+
+If a message shows several files, include the number shown beside the file, such as **File 2**. If there’s just one file, say that the report concerns the attachment. Leave out filenames and contents. You can report a file without opening it.
 
 Choose **Block sender** to stop new messages from that sender for that team account on this device. To undo it, open **Blocked senders** in your chat list and tap **Unblock**. Blocking leaves earlier messages, team membership and location sharing unchanged.
 
