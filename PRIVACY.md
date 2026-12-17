@@ -1,24 +1,24 @@
-# GridFix privacy policy for iPhone, iPad and Apple Watch
+# GridFix privacy policy
 
-**Using MGRS GPS for Android?** [Jump to the existing Android version](#android). The Apple section applies only to GridFix on iPhone, iPad and Apple Watch.
+**Still using MGRS GPS for Android?** [Read the original MGRS GPS document](#android). The GridFix section covers Android 2.0, Wear OS, iPhone, iPad and Apple Watch. If you keep using an earlier Android version, the original MGRS GPS document still applies.
 
-Apollo Developments LLC operates GridFix. First effective for iOS on December 13, 2026. Updated December 15, 2026. Write to [support@apollodevstudio.com](mailto:support@apollodevstudio.com) about this policy or your data.
+Apollo Developments LLC operates GridFix. First effective for iOS on December 13, 2026. iOS policy updated December 15, 2026. Effective for Android 2.0 and Wear OS on December 16, 2026. Write to [support@apollodevstudio.com](mailto:support@apollodevstudio.com) about this policy or your data.
 
-This policy covers GridFix on iPhone, iPad and Apple Watch. You can read your grid and use the compass without creating a team account. Connecting to a team, using online maps, buying hosting and sending feedback each involve different information. GridFix does not sell personal information or use it for targeted advertising.
+You can read your grid and use the compass without creating a team account. Connecting to a team, using online maps, buying hosting and sending feedback each involve different information. GridFix does not sell personal information or use it for targeted advertising.
 
-[How to delete a team, leave a team or request data removal](#deletion-and-privacy-requests) · [Request deletion without the app](https://api.apollodevstudio.com/account-deletion/)
+[How to delete a team, leave a team or request data removal](#deletion-and-privacy-requests) · [Request deletion from GridFix without the app](https://api.apollodevstudio.com/account-deletion/)
 
 **How to withdraw consent**
 
-You can change your choices at any time. On iPhone or iPad, choose **Offline only** in Map layers to stop new online map requests. Turn off automatic road file size checks separately in **Settings → Road snapping**. To stop sharing your position with your team, turn off **Share my position**. To stop sending crash and freeze reports, choose **Never** in **Settings → Crash reports**. These choices affect future requests. They do not erase data already sent. You can [ask us to remove your data](#deletion-and-privacy-requests).
+You can change your choices at any time. On iPhone or iPad, choose **Offline only** in Map layers to stop new online map requests. On Android, turn off **Online maps** in Map layers. On Wear OS, open **Map → Info** and choose **Use offline maps**. Turn off automatic road file size checks separately in **Settings → Road snapping**. To stop sharing your position with your team, turn off **Share my position**. To stop sending crash and freeze reports, choose **Never** in **Settings → Crash reports**. These choices affect future requests. They do not erase data already sent. You can [ask us to remove your data](#deletion-and-privacy-requests).
 
 ## Who receives your information
 
 Third parties with whom Apollo shares your data, including service providers, will protect it at least as well as this policy and Apple’s App Review Guidelines require.
 
-We use Amazon Web Services (AWS) to run GridFix hosting, process orders, store backups and receive reports. The [AWS Customer Agreement](https://aws.amazon.com/agreement/) limits how AWS can access, use and disclose the content we host. We use [Google Workspace](https://cloud.google.com/terms/data-processing-addendum/) for support email. If you contact us, we use your address and the details you send to respond. The sections below explain what online map and download providers receive, how Apple handles purchases and what happens when you connect to a team.
+We use Amazon Web Services (AWS) to run GridFix hosting, process orders, store backups and receive reports. The [AWS Customer Agreement](https://aws.amazon.com/agreement/) limits how AWS can access, use and disclose the content we host. We use [Google Workspace](https://cloud.google.com/terms/data-processing-addendum/) for support email. If you contact us, we use your address and the details you send to respond. The sections below explain what online map and download providers receive, how Apple and Google handle purchases and what happens when you connect to a team.
 
-[GitHub](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement) hosts our privacy policy, terms and help pages. When you open a page, GitHub receives your network address and the page request. Apple Watch also retrieves this policy from GitHub when you open it. GitHub may use network addresses to estimate a general location.
+[GitHub](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement) hosts our privacy policy, terms and help pages. When you open a page, GitHub receives your network address and the page request. Apple Watch requests this policy from GitHub when you open it. Wear OS saves a copy for offline reading. After 24 hours it tries to refresh that copy the next time you open it. If the update fails, you may still see the earlier version. GitHub may use network addresses to estimate a general location.
 
 ## Your device and watch
 
@@ -28,13 +28,15 @@ With location permission, GridFix uses your position to show your grid, measure 
 
 A paired watch can receive your selected waypoint, map features, settings, team updates, guidance and offline data. It can keep a local copy between sessions. A watch can use its own GPS for position. Check both devices when removing saved information.
 
+On Android, your phone can tell your paired Wear OS watch whether you have Pro, even when you use the free version. With Pro, the phone can also sync the map and team information described above. Clearing the selected waypoint on your phone changes the target on the watch after it syncs. It doesn’t delete the waypoint from your library. [Google’s Wear OS service](https://developer.android.com/training/wearables/data/overview) can carry these updates over Bluetooth or through Google’s servers, depending on the connection.
+
 ## Maps, elevation and roads
 
-On iPhone and iPad, choose online maps or offline maps when you first open GridFix. Change this later in Map layers under Offline only. Online providers receive your network address and requests for the map and elevation tiles you view. Apple Watch maps and road downloads work separately.
+Online providers receive your network address and can infer an area from the map tiles, elevation tiles or regions requested. A map that follows your position can reveal where you are. Choose online or saved maps when you start GridFix. To stop automatic map and elevation requests, use Map layers on your phone or tablet. Wear OS has a separate choice in Map → Info. Requested downloads and updates can still contact providers.
 
-On iPhone and iPad, maps come from the [U.S. Geological Survey](https://www.usgs.gov/office-of-the-director/privacy-policies) and, where available, [Esri](https://www.esri.com/en-us/privacy/overview). For elevation, GridFix requests a map square directly from [Mapzen Terrain Tiles on AWS](https://registry.opendata.aws/terrain-tiles/). The service sees your IP address, the square and its zoom level. Apple Watch uses [Apple Maps](https://www.apple.com/legal/privacy/data/en/apple-maps/) online and can receive USGS data downloaded by iPhone.
+On phones and tablets, maps come from the [U.S. Geological Survey](https://www.usgs.gov/office-of-the-director/privacy-policies) and, where available, [Esri](https://www.esri.com/en-us/privacy/overview). For elevation, GridFix requests a map square directly from [Mapzen Terrain Tiles on AWS](https://registry.opendata.aws/terrain-tiles/). The service sees your IP address, the square and its zoom level. Apple Watch uses [Apple Maps](https://www.apple.com/legal/privacy/data/en/apple-maps/) online and can receive USGS data downloaded by iPhone. Wear OS uses USGS or Esri for online maps.
 
-A requested map square may be somewhere you are browsing or your current location. As you move, several requests together may reveal your route. Choose **Offline only** to use saved areas without asking for new map squares.
+A requested map square may be somewhere you are browsing or your current location. As you move, several requests together may reveal your route. Choose offline maps on your device to use saved areas without requesting new tiles.
 
 **How providers handle these requests**
 
@@ -44,31 +46,53 @@ GridFix uses elevation tiles for contour lines, terrain visibility estimates and
 
 The [Linux Foundation](https://www.linuxfoundation.org/legal/privacy-policy) describes how it protects personal information and generally keeps it for as long as needed for the purpose of collection. It may keep records longer for legal obligations or disputes. The terrain service may log your IP address together with the map square, zoom level and time. The public notices do not say whether it keeps these details together or for how long. Deleting a saved map removes the local copy. It does not delete a provider’s request logs.
 
-GridFix can suggest road regions on your device. Automatic file size checks are off by default. You can enable estimates at first use or turn on **Check road file sizes automatically** under **Settings → Road snapping**. GridFix can then check regions suggested by your map, route or search, even with offline maps. When you pause while typing, GridFix can check up to eight matching regions before you pick one. Your search text stays on your device. The regional filenames can suggest what you searched for. Turn the switch off to stop future automatic estimates. Downloads, updates and requests for missing road coverage can still check file sizes as part of getting the files.
+GridFix can suggest road regions on your device. Automatic file size checks are off by default. On iPhone and iPad you can enable estimates at first use. On any phone or tablet, turn on **Check road file sizes automatically** under **Settings → Road snapping**. GridFix can then check regions suggested by your map, route or search, even with offline maps. When you pause while typing, GridFix can check up to eight matching regions before you pick one. Your search text stays on your device. The regional filenames can suggest what you searched for. Turn the switch off to stop future automatic estimates. Downloads, updates and requests for missing road coverage can still check file sizes as part of getting the files.
 
 Road data comes from OpenStreetMap. GridFix can contact [Geofabrik](https://www.geofabrik.de/geofabrik/imprint.html) for a list of regions. For most regions, size checks and downloads send your network address and the regional filename to Geofabrik. Geofabrik says it keeps individual download records, including part of your IP address and the requested URL, for 90 days and summary statistics longer. Apollo receives the requests for Gulf and Iraq files. You can use saved data locally without downloading it again.
 
+## QR scanning on Android
+
+On Android, GridFix starts Google’s scanner only when you choose **Scan QR**. Typing a code or pasting a link skips the scanner. Google Play services processes the camera image on your device. GridFix receives the scanned text. Google says its scanner does not send the image or the result to Google. If you use the result to join a team, GridFix contacts the selected server. You can also paste a link or enter a code where offered.
+
+[Google’s ML Kit](https://developers.google.com/ml-kit/terms) sends Google technical data about scanner use and performance. This can include device and app details, installation identifiers, scanner settings and response times. Google uses these records to diagnose problems, maintain and improve the scanner and detect misuse. GridFix’s **Crash reports** setting does not control these records.
+
 ## Team connections
 
-You choose your TAK server. The operator can be your organization, another provider or GridFix. When you connect, the server sees that you are online. Even with **Share my position** off, it receives your callsign (the name you use on the team), team and role labels, an app-generated identifier, app version and platform. The server also receives your sign-in information and network address.
+You choose your TAK server. The operator can be your organization, another provider or GridFix. When you connect, the server sees that you are online. Even with **Share my position** off, it receives your callsign (the name you use on the team), team and role labels, an app-generated identifier, the platform and a version label. The server also receives your sign-in information and network address.
 
-**Share my position** sends your position and accuracy to the team. Turn it off to stop sharing your position while staying connected. Hiding the team layer only changes what you see. Disconnect to stop live team communication.
+On Android, GridFix creates a random TAK identifier for this installation. It can send the same identifier to different team servers. Operators who compare records could recognize the same installation even if you change your callsign. The version label in the team’s online status can differ from the version you installed.
+
+If you import a team connection on Android, check who runs the server before you join. An independent operator decides how long to keep team records and who can access them. Ask that operator to remove records on its server. You can [contact Apollo separately](#deletion-and-privacy-requests) about information we hold.
+
+On Android, GridFix declines imported team connections that are unencrypted. If you saved one in an earlier version, it stays listed so you can replace it or forget it. GridFix won’t reconnect to it. Ask your team administrator for an encrypted package.
+
+**Share my position** sends your position and accuracy to the team through the server you choose. On an Android phone or tablet, this can include an approximate location. While sharing is on, outgoing chat messages can also include your position. For live team sharing on Android, GridFix sends a position only if it is no more than 30 seconds old and the device reports an accuracy of 1 km or better. Turn it off to stop sharing your position while staying connected. Hiding the team layer only changes what you see. Disconnect to stop live team communication.
 
 On iPhone and iPad, team position sharing requires Precise Location. While sharing is on, a chat message can also include your position. If you turn off Precise Location, GridFix pauses position sharing and you can still chat. If you turn Precise Location back on, sharing can resume with a fresh position. To keep it off, turn off **Share my position** in GridFix.
 
 Messages and shared map items go through the selected server. Files you choose to share can include photos, voice recordings, music, other audio, videos and documents. These files can identify you or other people. Other people can keep what you send. A team seat without Pro provides limited access to the team's shared data. Ending the seat removes the seat-only map layer. Previously received messages or files can remain on devices.
 
-Direct and group messages include participant IDs. When you share a file in **All Chat Rooms**, GridFix can also send the server the IDs of online teammates. The server can keep a record of who shared the file and who can download it. GridFix uses your team roster for this. It does not read your device’s address book.
+On Android, a queued chat message can go out when you reconnect. If **Share my position** is on when GridFix sends the message, it can include your location at that time.
 
-Direct messages send delivery receipts and, by default, read receipts. Once you’ve set up a team, open GridFix **Settings → TAK server**. Turn on **Confirm chat reads by hand** to decide when to confirm that you’ve read a message. Use **Mark as read** when you’re ready. Delivery receipts stay on.
+When you share a waypoint or drawing in Android chat, GridFix uses the version saved when it sends the item. If a recipient requests a missing item later, GridFix can automatically send them the latest version, including edits you made after sharing it. For private changes, create a separate item in an unshared folder.
+
+On Android, a folder you share live can send visible map items to everyone on the selected server. New items and edits can go out automatically, including after you reconnect. In a collaborative folder, other members can see and edit shared items. GridFix can queue changes while you’re offline and send them when you reconnect. Check which folder you’re saving to before adding a private waypoint or drawing.
+
+Direct and group messages include participant IDs that can show who talks to whom. When you share a file in All Chat Rooms, GridFix can also send the server individual IDs of teammates who are online. The server can keep a record of who shared the file and who can download it. GridFix uses the team roster and does not read your device’s address book.
+
+Your team server can see who exchanges direct messages. GridFix automatically confirms delivery to the sender, even before you open the message. On Android, delivery receipts can go out while the team rules pause outgoing messages. By default, GridFix also tells the sender when you read a message. To choose when to send read receipts, turn on **Confirm chat reads by hand** under **TAK → Server** on Android or under Settings → TAK server on iPhone and iPad. Use **Mark as read** when you’re ready. Delivery receipts stay on. This setting does not change position sharing.
 
 GridFix remembers on this device which version of the team rules you accepted. It checks outgoing chat text and file captions on the device for a short list of English racial slurs. If a new draft is flagged, you can edit it before sending. This check does not scan files or images, send text to a moderation service or make a report.
 
-Blocking a sender stores their identifier and callsign in your local chat history. This stops new messages from that sender for that team account on that device. Earlier messages and location sharing are unchanged.
+Blocking a sender stores their identifier and callsign in your local chat history. In a temporary Android chat, the block lasts only for that session. This stops new messages from that sender for that team account on that device. Earlier messages and location sharing are unchanged.
+
+On Android, you can prepare a report about a message, sender or numbered attachment. If you tap **Send report**, GridFix tries to submit it directly to Apollo. You choose a reason, check the team host and review the report before sending. GridFix sends the report reference, app platform, host choice, chat type, reason, what you’re reporting, message time and the message ID when available. This can help us locate the original message. The report leaves out names, team and chat names, message text, filenames, files, location and your contact details. We can’t reply to you through an in-app report.
+
+Our ordering service in Northern Virginia sends these details to Apollo’s support mailbox through Amazon Simple Email Service. We use them to review reported behavior. The service keeps a receipt with the random report reference, a digital fingerprint, submission time and acceptance status to avoid duplicates. We schedule receipt cleanup after 48 hours. The support email is kept separately under the email retention terms below. If you want to ask about a report or request deletion, email support with its reference.
 
 If you choose to report a message, GridFix can open an email draft with the message time and a message ID when available. It leaves out the chat text, attachments and sender’s name. If you send the email, we receive your email address, the report details and anything you add. We use these to review the report and respond.
 
-If you choose an independent TAK server, GridFix sends the information described above directly to the operator you select. Apollo does not run that server. Before you connect, check how the operator uses, keeps and deletes your information. Contact that operator for help removing data on its server. For GridFix hosting, contact [support@apollodevstudio.com](mailto:support@apollodevstudio.com).
+Before you connect to a server run by another organization, check who operates it and how it uses, keeps and deletes your information. Contact that operator for help removing data on its server. For GridFix hosting, contact [support@apollodevstudio.com](mailto:support@apollodevstudio.com).
 
 ## GridFix Standard hosting
 
@@ -92,7 +116,9 @@ Standard team servers aim to keep technical logs for about 30 days. Storage limi
 
 ## Payment, delivery and recovery
 
-[Apple handles App Store purchases](https://www.apple.com/legal/privacy/data/en/app-store/). Your store account manages your GridFix Pro subscription. GridFix checks your access with the store. We do not receive your payment card details. For hosted orders, GridFix verifies purchase proof and records the transaction, product, platform, installation identifier, server settings, management credentials, dates and any delivery failures or refunds. The installation identifier can survive reinstall on Apple devices. We use this information to deliver purchases, avoid applying them twice and resolve problems.
+On Android, opening **Team server** can start a capacity check before you buy anything. GridFix sends Apollo an identifier for this installation, the selected plan and region, and any preferred region. It also tells us you’re using Google Play. We use this information to check capacity and create a temporary checkout record when service is available. This record does not guarantee a server. Changing the plan or region can repeat this check. Checking availability does not place an order or charge you.
+
+[Apple handles App Store purchases](https://www.apple.com/legal/privacy/data/en/app-store/) and Google handles Google Play purchases. Your store account manages your GridFix Pro subscription. GridFix checks your access with the store. We do not receive your payment card details. For hosted orders, GridFix verifies purchase proof and records the transaction, product, platform, installation identifier, server settings, management credentials, dates and any delivery failures or refunds. The installation identifier can survive reinstall on Apple devices. We use this information to deliver purchases, avoid applying them twice and resolve problems.
 
 When we process a refund for hosting time, we can record the number of seconds removed against the order reference. If Apple reverses a refund, we may keep its decision time and reference with the order to check whether we need to restore service. If you already used all the time, the number of seconds removed can be zero. It has no fixed deletion date after ordinary expiry. We remove it when we erase that server at the owner’s request. Separate accounting records can remain as explained below.
 
@@ -104,11 +130,13 @@ When paid time ends normally, you have three days to extend the running server. 
 
 ## Feedback and diagnostics
 
-You decide whether to send feedback. A report can include your text, category, app and system versions and device model. You can send feedback without a screenshot. If you take one, check the preview before attaching it. It may show your location or other private information. Every route rating includes route statistics, app and system versions and device model. You can add a score or comment. Coordinates are off by default. If you include them, iPhone and iPad share the saved route points or planned road path. These coordinates can reveal sensitive places. The duration reflects your navigation session. We use ratings, comments, route statistics and any route points you choose to share to evaluate navigation quality and identify improvements. Ratings may wait on your device until you reconnect. Check attachments before sending.
+**Google Play reviews.** After you reach a destination or finish a course on Android, Google Play may ask you to rate GridFix. You can dismiss the prompt. If you submit a rating or write a review, it goes to Google Play. Reviews can be public. In a closed test, Google shares the review privately with Apollo. [Google explains how reviews work](https://developer.android.com/guide/playcore/in-app-review).
+
+You decide whether to send feedback. A report can include your text, category, app and system versions and device model. You can send feedback without a screenshot. Check any screenshot before you attach it. It may show your location or other private information. Every route rating includes route statistics, app and system versions and device model. You can add a score or comment. Coordinates are off by default. If you include them, iPhone and iPad share the saved route points or planned road path. Android shares the route checkpoints. These coordinates can reveal sensitive places. The duration reflects your navigation session. Ratings may wait on your device until you reconnect. We use them to evaluate navigation quality and identify improvements. Check attachments before sending.
 
 **Crash and freeze reports are optional.** We use them to find and fix problems. They can include the app version, operating system, device model, error codes, parts of the call stack, the screen you were using, available memory and how long the app had been running. They can also indicate whether you were connected to a team, following a route or recording a track.
 
-On iPhone and iPad, open **Settings** in GridFix and choose **Crash reports**. GridFix skips freezes shorter than two seconds.
+On iPhone and iPad, open **Settings** in GridFix and choose **Crash reports**. GridFix skips freezes shorter than two seconds. On an Android phone or tablet, open **Settings** and scroll to **Crash reports**.
 
 With **Ask each time**, reports wait on your device. GridFix asks at most once each time you open the app. You can review the reports before deciding. One answer covers all waiting crash and freeze reports.
 
@@ -126,13 +154,15 @@ We use Google Apps Script to check the sender, recipient, subject and other deli
 
 ## Deletion and privacy requests
 
-If you own a paid team, open **TAK → Team server** in GridFix and choose **Delete server** on the team’s card. If you cannot use the app or no longer have your recovery code, [request deletion of a team you own](https://api.apollodevstudio.com/account-deletion/#support). On a test server, use **End test server**. Wait for GridFix to confirm that deletion has finished. If cleanup is pending, you may need to retry. Confirmed owner deletion is permanent. It removes the active team database, uploads, recovery backups, invitations and recovery material. It does not recall copies delivered to others or erase separate reports, technical logs or accounting records. A minimal team identifier, deletion receipt and credential version remain to recognize repeated requests and reject obsolete credentials. The service has no automatic deletion date for this minimal record.
+If your team uses a server outside GridFix hosting, contact its operator to remove your login and data from its server. If you’re unsure who hosts the team, ask the person who invited you. You can still [ask Apollo to remove information we hold](https://api.apollodevstudio.com/account-deletion/#content-removal), including feedback or support emails.
 
-Separate accounting records can retain the purchase date, marketplace, amount, currency and transaction identifier. We remove the identifier at the first purchase anniversary. We delete the remaining detached accounting record three years after the end of the purchase calendar year. Apple keeps its own records.
+If you own a paid team hosted by GridFix, open **TAK → Team server** in GridFix and choose **Delete server** on the team’s card. If you cannot use the app or no longer have your recovery code, [request deletion of a team you own](https://api.apollodevstudio.com/account-deletion/#support) or start a new email directly to [support@apollodevstudio.com](mailto:support@apollodevstudio.com?subject=GridFix%20hosted%20server%20deletion%20request) with the subject **GridFix hosted server deletion request**. Include only your Apple Order ID or Google Play order number. Never send passwords, recovery codes, sign-in links or payment details. A person must verify ownership. An automatic receipt only confirms that your request arrived. On a test server, use **End test server**. Wait for GridFix to confirm that deletion has finished. If cleanup is pending, you may need to retry. Confirmed owner deletion is permanent. It removes the active team database, uploads, recovery backups, invitations and recovery material. It does not recall copies delivered to others or erase separate reports, technical logs or accounting records. A minimal team identifier, deletion receipt and credential version remain to recognize repeated requests and reject obsolete credentials. The service has no automatic deletion date for this minimal record.
 
-If you joined a GridFix team as a member or admin, choose **Leave server** to request removal of your membership. Wait for confirmation before clearing the app. Once you leave, your login and devices lose access.
+Separate accounting records can retain the purchase date, marketplace, amount, currency and transaction identifier. We remove the identifier at the first purchase anniversary. We delete the remaining detached accounting record three years after the end of the purchase calendar year. Apple and Google keep their own records.
 
-If you no longer have GridFix or can’t use **Leave server**, you can [request deletion of your membership and associated data](https://api.apollodevstudio.com/account-deletion/#member) without reinstalling. Email [support@apollodevstudio.com](mailto:support@apollodevstudio.com?subject=GridFix%20membership%20deletion%20request) with the subject **GridFix membership deletion request**. We’ll check that the membership is yours. You don’t need a purchase reference. Never send a password, recovery code or private team content. For a team hosted outside GridFix, contact its operator.
+If you joined a team hosted by GridFix as a member or admin, choose **Leave server** to request removal of your membership. Wait for confirmation before clearing the app. Once you leave, your login and devices lose access.
+
+If you no longer have the app or can’t use **Leave server** on a GridFix-hosted team, you can [request deletion of your membership and associated data](https://api.apollodevstudio.com/account-deletion/#member) without reinstalling. Email [support@apollodevstudio.com](mailto:support@apollodevstudio.com?subject=GridFix%20membership%20deletion%20request) with the subject **GridFix membership deletion request**. We’ll check that the membership is yours. You don’t need a purchase reference. Never send a password, recovery code or private team content.
 
 On a Standard team, **Leave server** removes unfinished uploads. Once GridFix confirms you’ve left, files the server identifies as uploaded only by you become unavailable, even if you made them public or added them to a shared folder.
 
@@ -152,7 +182,7 @@ Older shared items and their change history may still show your sign-in name or 
 
 You can [ask us to remove specific data](https://api.apollodevstudio.com/account-deletion/#content-removal) while keeping your account, after you leave or after an admin removes you. You don’t need to rejoin or provide an order number. Email [support@apollodevstudio.com](mailto:support@apollodevstudio.com?subject=GridFix%20content%20removal) with the subject **GridFix content removal**. Include the approximate date and the type of item, such as a post, file, feedback report or support email. Leave out private messages, files, passwords and recovery codes. We may need more information to identify your contribution.
 
-**Forget server** removes one saved connection from your device. **Erase TAK data on this device** clears saved TAK connections, credentials and caches for every server on that device. Neither action requests removal of a membership or deletes the hosted team. Leaving or deleting a team does not cancel Pro. Manage your subscription with Apple.
+**Forget server** removes one saved connection from your device. **Erase TAK data on this device** clears saved TAK connections, credentials and caches for every server on that device. On Android, forgetting one server keeps your callsign and TAK identifier. Erasing all TAK data on the device clears both. Neither action requests removal of a membership or deletes the hosted team. Leaving or deleting a team does not cancel Pro. Manage your subscription with Apple or Google.
 
 Contact [support@apollodevstudio.com](mailto:support@apollodevstudio.com) to ask about access, correction or deletion. Include only what is necessary to identify the request. We may need to verify your authority. Please contact us if you believe a child has sent us personal information. GridFix is not directed to children.
 

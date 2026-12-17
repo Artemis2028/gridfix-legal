@@ -1,8 +1,8 @@
-# GridFix terms of use for iPhone, iPad and Apple Watch
+# GridFix terms of use
 
-**Using MGRS GPS for Android?** [Jump to the existing Android version](#android). The Apple section applies only to GridFix on iPhone, iPad and Apple Watch.
+**Still using MGRS GPS for Android?** [Read the original MGRS GPS document](#android). The GridFix section covers Android 2.0, Wear OS, iPhone, iPad and Apple Watch. If you keep using an earlier Android version, the original MGRS GPS document still applies.
 
-Effective for iOS on December 13, 2026. These terms cover GridFix and GridFix hosting provided by Apollo Developments LLC. Contact [support@apollodevstudio.com](mailto:support@apollodevstudio.com) for help.
+Effective for iOS on December 13, 2026. Effective for Android 2.0 and Wear OS on December 16, 2026. These terms cover GridFix and GridFix hosting provided by Apollo Developments LLC. Contact [support@apollodevstudio.com](mailto:support@apollodevstudio.com) for help.
 
 ## Navigation and safety
 
@@ -20,15 +20,15 @@ You are responsible for operating your vehicle safely. A route review or a navig
 
 ## License and personal data
 
-Your use of the app is subject to the license supplied through the App Store. These terms also govern the GridFix services provided by Apollo Developments LLC. Do not resell or redistribute the app or circumvent its access controls. Third-party and open-source components retain their own licenses. GridFix has no government or military affiliation.
+On Apple devices, your use of the app is subject to the license supplied through the App Store. On Android, you may install and use GridFix on devices you own or control under a personal, nonexclusive, nontransferable license. These terms also govern the GridFix services provided by Apollo Developments LLC. Do not resell or redistribute the app or circumvent its access controls. Third-party and open-source components retain their own licenses. GridFix has no government or military affiliation.
 
 You retain your rights to personal waypoints, routes, tracks, drawings and other material you create. Keep backups of important information. When you send material to others, you authorize delivery and storage for that purpose. Only share material you have the right to share. See our [privacy policy](PRIVACY.md) for details.
 
 ## Free access and GridFix Pro
 
-You can read your grid, use the compass, view the map and browse saved items for free. GridFix Pro adds editing, route planning and other features shown in the app. The paired Apple Watch app requires Pro.
+You can read your grid, use the compass, view the map and browse saved items for free. GridFix Pro adds editing, route planning and other features shown in the app. The paired Apple Watch app requires Pro. A new standalone Wear OS installation can show your grid. Once the watch receives your phone’s subscription status, it requires Pro on that phone.
 
-Apple displays your plan, billing interval, price and any introductory offer before you subscribe. Pro renews automatically unless canceled. Manage the subscription through the store account used to subscribe. Uninstalling GridFix or deleting a server does not cancel Pro. When access ends, you can still view your saved items. Reconnect to the store if GridFix needs to verify your subscription.
+Apple or Google displays your plan, billing interval, price and any introductory offer before you subscribe. Pro renews automatically unless you cancel or the store says your offer ends without renewal. Manage the subscription through the store account used to subscribe. Uninstalling GridFix or deleting a server does not cancel Pro. When access ends, you can still view your saved items. Reconnect to the store if GridFix needs to verify your subscription.
 
 ## Team access
 
@@ -36,7 +36,7 @@ You choose which TAK server to connect to. Third-party operators set their own t
 
 ## Fixed-term server hosting
 
-Hosting is a separate one-time purchase through Apple. Choose an available location, a team size and a term of 1, 3, 7, 14 or 30 days. Squad has 10 seats and Platoon has 25. Hosting does not renew automatically or include a personal Pro subscription. Your region determines where the team server runs. We process orders and store team backups in Virginia, United States, including for servers in Sydney.
+Where available, hosting is a separate one-time purchase through Apple or Google. Choose an available location, a team size and a term of 1, 3, 7, 14 or 30 days. Squad has 10 seats and Platoon has 25. Hosting does not renew automatically or include a personal Pro subscription. Your region determines where the team server runs. We process orders and store team backups in Virginia, United States, including for servers in Sydney.
 
 Paid time starts when we accept the order and begin setup. Check the expiry time in the app. An extension adds days to the current expiry. During the three-day grace period after expiry, an extension starts from the time you extend. A Squad owner can upgrade to Platoon for the remaining term. The upgrade price depends on the remaining time. An upgrade adds seats without extending the term. An upgrade or recovery can interrupt access.
 
@@ -54,7 +54,7 @@ Follow applicable law and respect the rights of others. Do not harass anyone, sh
 
 These rules apply to team chats, profiles, invitations, shared map items, folders and attachments. Do not post threats, harassment, hateful attacks, sexually explicit material, spam or content that exploits children. Do not impersonate others or share someone’s private information, location or images without permission.
 
-To report a message, open its message options in GridFix. You can block the sender on this device and review an email draft. To report other team content or question an access restriction, email support@apollodevstudio.com. Describe what happened, when and whether GridFix hosts the server. Include the message ID if available. Leave out private files and locations. You can contact Apollo directly about a team administrator without contacting that person first. If an independent operator runs your server, you can also report the issue to that operator when appropriate.
+To report a message, open its message options in GridFix. You can block the sender on this device and review an email draft. When direct reporting is available on Android, you can send a report about a message, sender or numbered attachment to Apollo from GridFix. To request a reply, email support with the report reference. To report other team content or question an access restriction, email support@apollodevstudio.com. Describe what happened, when and whether GridFix hosts the server. Include the message ID if available. Leave out private files and locations. You can contact Apollo directly about a team administrator without contacting that person first. If an independent operator runs your server, you can also report the issue to that operator when appropriate.
 
 Blocking a sender leaves Pro and paid hosting unchanged. If a restriction affects paid hosting, contact support about the order before buying again. Use the original marketplace to request a refund. Your rights under applicable consumer law still apply.
 
