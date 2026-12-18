@@ -1,8 +1,10 @@
 # GridFix privacy policy
 
-**Still using MGRS GPS for Android?** [Read the original MGRS GPS document](#android). The GridFix section covers Android 2.0, Wear OS, iPhone, iPad and Apple Watch. If you keep using an earlier Android version, the original MGRS GPS document still applies.
+**Still using MGRS GPS for Android?** [Read the original MGRS GPS policy](#android). For versions 0.9.32 and 1.0.4, the billing notice below also applies. It clarifies what Google can receive even if you never buy anything. The rest of the GridFix policy covers Android 2.0, Wear OS, iPhone, iPad and Apple Watch.
 
-Apollo Developments LLC operates GridFix. First effective for iOS on December 13, 2026. iOS policy updated December 15, 2026. Effective for Android 2.0 and Wear OS on December 16, 2026. Write to [support@apollodevstudio.com](mailto:support@apollodevstudio.com) about this policy or your data.
+**Google Play billing checks on Android.** On phones and tablets, MGRS GPS (versions 0.9.32 and 1.0.4) and GridFix 2.0 automatically check your purchase status with Google Play when you open or return to the app. Google’s billing library can send Google technical information about successful or failed requests and connection problems. Google uses this information to improve billing and troubleshoot errors. Your GridFix crash report setting only controls the reports you send to Apollo. In MGRS GPS, you choose whether to email a crash report. Neither choice turns off billing checks. [Google’s privacy policy](https://policies.google.com/privacy) explains how Google handles this information.
+
+Apollo Developments LLC operates GridFix. First effective for iOS on December 13, 2026. iOS policy updated December 15, 2026. Effective for Android 2.0 and Wear OS on December 16, 2026. Android billing clarification dated December 18, 2026. Write to [support@apollodevstudio.com](mailto:support@apollodevstudio.com) about this policy or your data.
 
 You can read your grid and use the compass without creating a team account. Connecting to a team, using online maps, buying hosting and sending feedback each involve different information. GridFix does not sell personal information or use it for targeted advertising.
 
